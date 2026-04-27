@@ -20,5 +20,6 @@ Route::get('/dashboard', function () {
 
 Route::get('/cek', function () {
     $user = User::all();
+
     dd($user);
 });

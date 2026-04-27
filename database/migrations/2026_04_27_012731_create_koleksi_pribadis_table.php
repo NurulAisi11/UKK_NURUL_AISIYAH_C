@@ -12,6 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('koleksi_pribadis', function (Blueprint $table) {
+<<<<<<< HEAD
     $table->id('KoleksiID');
 
     $table->unsignedBigInteger('UserID');   // WAJIB ADA
@@ -23,6 +24,13 @@ return new class extends Migration
     $table->foreign('UserID')->references('UserID')->on('users')->onDelete('cascade');
     $table->foreign('BukuID')->references('BukuID')->on('bukus')->onDelete('cascade');
 });
+=======
+            $table->id('KoleksiID');
+            $table->foreign('UserID')->references('UserID')->on('users');
+            $table->foreign('BukuID')->references('BukuID')->on('bukus');
+            $table->timestamps();
+        });
+>>>>>>> 42a609b5a0f9e0ec9ec64cb2cac26939fc08b676
     }
 
     /**
