@@ -11,7 +11,7 @@
             background: #f4f6fb;
         }
 
-        .card-register {
+         .card-register {
             max-width: 420px;
             margin: 80px auto;
             padding: 25px;
